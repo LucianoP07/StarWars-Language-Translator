@@ -8,7 +8,7 @@ export default function LanguageSelector() {
 ];
     return (
         <fieldset className="fieldset p-0 m-0">
-            <legend className="fieldset-legend p-0 pb-1">Language</legend>
+            <legend className="fieldset-legend p-1 pb-1">Pick a Language to translate</legend>
             <select defaultValue="" className="select w-full max-w-xs">
                 <option value="" disabled>Pick a Language</option>
                 {LANGUAGES.map((lang) => (
