@@ -1,11 +1,6 @@
+import { LANGUAGES } from "../data/translatorData";
+
 export default function LanguageSelector() {
-    const LANGUAGES = [
-    { value: "basic", label: "Galactic Basic (English)" },
-    { value: "aurebesh", label: "Aurebesh" },
-    { value: "ur-kittat", label: "Ur-Kittât" },
-    { value: "huttese", label: "Huttese" },
-    { value: "mandoa", label: "Mando'a" },
-];
     return (
         <fieldset className="fieldset p-0 m-0">
             <legend className="fieldset-legend p-1 pb-1">Pick a Language to translate</legend>
