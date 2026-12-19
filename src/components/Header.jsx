@@ -6,7 +6,7 @@ export default function Header() {
             <div className="flex-1">
                 <div className="inline-flex flex-col items-center text-center">
                     <a className="text-5xl font-bold leading-none">Star Wars <br/> Translator</a>
-                    <a className="text-md mt-1">For all your translating needs.</a>
+                    <a className="text-md mt-1">Translating languages across the galaxy.</a>
                 </div>
                 
             </div>
