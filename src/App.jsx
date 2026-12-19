@@ -1,13 +1,13 @@
 import Header from './components/Header'
 import './App.css'
-import TranslatorInput from './components/TranslatorInput'
+import TranslatorPanel from './components/TranslatorPanel'
 
 function App() {
 
   return (
     <>
       <Header/>
-      <TranslatorInput />
+      <TranslatorPanel />
     </>
   )
 }
