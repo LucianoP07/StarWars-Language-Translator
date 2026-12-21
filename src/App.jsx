@@ -4,14 +4,15 @@ import TranslatorPanel from './components/TranslatorPanel'
 import Footer from './components/Footer'
 
 function App() {
-
-  return (
-    <>
-      <Header/>
-      <TranslatorPanel />
-      <Footer/>
-    </>
-  )
+    return (
+        <div className="min-h-screen flex flex-col">
+            <Header />
+            <main className="flex-1">
+                <TranslatorPanel />
+            </main>
+            <Footer />
+        </div>
+    );
 }
 
 export default App
