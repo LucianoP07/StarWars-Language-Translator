@@ -28,7 +28,7 @@ export default function TranslatorPanel() {
     const translatedText = translateText(inputText, language);
 
     return (
-        <main className="flex justify-center px-6 py-10">
+        <main className="flex-1 flex items-center justify-center px-7 pb-16 pt-6">
             <div className="card bg-base-200 shadow-md w-full max-w-7xl p-6 gap-2">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-end">
                     <div className="flex items-center pb-1 min-h-10">
