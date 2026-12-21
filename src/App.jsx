@@ -1,6 +1,7 @@
 import Header from './components/Header'
 import './App.css'
 import TranslatorPanel from './components/TranslatorPanel'
+import Footer from './components/Footer'
 
 function App() {
 
@@ -8,6 +9,7 @@ function App() {
     <>
       <Header/>
       <TranslatorPanel />
+      <Footer/>
     </>
   )
 }
